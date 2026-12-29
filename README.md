@@ -1,8 +1,9 @@
 # rasputin-agents
 
-Agent-facing install and ops tooling for [Rasputin](https://rasputin.geekdojo.com) — the
-open-source homelab cluster system (beta, AGPL-3.0). One skill, packaged for the two
-big agent ecosystems.
+Install and operate [Rasputin](https://rasputin.geekdojo.com), an open-source
+homelab cluster system in beta, with one skill for Claude Code and Codex.
+
+This repository is licensed under [AGPL-3.0](LICENSE).
 
 ## Claude Code
 
