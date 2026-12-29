@@ -1,7 +1,7 @@
 # rasputin-agents
 
 Agent-facing install and ops tooling for [Rasputin](https://rasputin.geekdojo.com) — the
-open-source homelab cluster system (pre-alpha, AGPL-3.0). One skill, packaged for the two
+open-source homelab cluster system (beta, AGPL-3.0). One skill, packaged for the two
 big agent ecosystems.
 
 ## Claude Code
@@ -68,5 +68,5 @@ The flasher (`bootstrap.sh`) carries the same fingerprint in its own source and 
 root CA that does not match it, so a first flash does not depend on anyone comparing this
 by eye. This mirror is for a human who wants a second channel.
 
-Pre-alpha, honestly labeled: image layouts and update formats still change without
+Beta, honestly labeled: image layouts and update formats still change without
 notice. Issues → [rasputin-control-plane](https://github.com/geekdojo/rasputin-control-plane/issues).

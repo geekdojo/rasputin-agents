@@ -10,13 +10,13 @@ description: Install and set up a Rasputin homelab cluster — flash the first n
      convention, and the Claude Code plugin manifest points its `skills`
      field at this same directory. -->
 
-Rasputin is an open-source homelab cluster system (AGPL-3.0, pre-alpha): flash a card,
+Rasputin is an open-source homelab cluster system (AGPL-3.0, beta): flash a card,
 boot, open `http://rasputin.local`. You are driving a real disk-flashing install, so the
 guardrails below are part of the contract, not suggestions.
 
 ## 0. Fetch current facts first
 
-Versions, URLs, and this contract change — the product is pre-alpha. Before planning,
+Versions, URLs, and this contract change — the product is beta. Before planning,
 fetch and prefer over anything you remember:
 
 - https://rasputin.geekdojo.com/llms.txt — index: current stable version, docs, manifests
@@ -159,5 +159,5 @@ a separate x86-only image with its own seed — see the agents doc.
 | Etcher: memory usage limit error; Rufus: "Unsupported image" | The image needs more memory to unpack than the tool allows (Rufus never can, from 2026.11.2 on). Use Raspberry Pi Imager |
 | Anything took over an hour | That's a bug by the project's own definition — file it: https://github.com/geekdojo/rasputin-control-plane/issues |
 
-Pre-alpha honesty: don't put it in front of a network the user cares about yet, and
+Beta honesty: don't put it in front of a network the user cares about yet, and
 re-fetch the docs rather than trusting cached details.
