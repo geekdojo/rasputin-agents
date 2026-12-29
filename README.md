@@ -68,5 +68,6 @@ The flasher (`bootstrap.sh`) carries the same fingerprint in its own source and 
 root CA that does not match it, so a first flash does not depend on anyone comparing this
 by eye. This mirror is for a human who wants a second channel.
 
-Beta, honestly labeled: image layouts and update formats still change without
-notice. Issues → [rasputin-control-plane](https://github.com/geekdojo/rasputin-control-plane/issues).
+It's beta. Starting with 2026.12.1, a cluster can update to newer stable releases
+without reflashing. Read the release notes before updating: if a release requires
+installing another one first, they will say so. Issues → [rasputin-control-plane](https://github.com/geekdojo/rasputin-control-plane/issues).
